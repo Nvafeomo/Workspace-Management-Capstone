@@ -96,7 +96,7 @@ export const WorkspacePage = () => {
     });
   }, [id, user?.id]);
 
-  // --- NEW: Handle Delete Function ---
+  // Delete a resource after confirming it isn't borrowed or requested
   const handleDelete = async (resourceId: string, resourceName: string) => {
 
     //find resource to be deleted
@@ -292,7 +292,7 @@ export const WorkspacePage = () => {
                         Manage Members
                       </Link>
                   )}
-                  {/* NEW: Audit Logs Button */}
+                  {/* Audit logs link (admins, owners, and master users) */}
                   {(userRole === 'ADMIN' || globalRole === 'MASTER' || userRole === 'OWNER') && (
                       <Link
                           to={`/workspace/${id}/audit-logs`}
