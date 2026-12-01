@@ -1,4 +1,4 @@
-// Shared Supabase client for the app; src/lib/supabase.ts re-exports it.
+// Shared Supabase client for the app; import `supabase` from this module.
 import { createClient } from '@supabase/supabase-js'
 
 // Env vars match .env.example. VITE_SUPABASE_ANON_KEY, if set, takes precedence over
